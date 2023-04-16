@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
-const { GraphicsLayer, Sketch } = require("api/api").default;
+import GraphicsLayer from "api/layers/GraphicsLayer";
+import Sketch from "api/widgets/Sketch";
 
 export default ({ view }) => {
   const ref = useRef();

@@ -2,7 +2,8 @@ import React, { useRef, useState, useEffect } from "react";
 import ReactDOM from "react-dom/client";
 import "./index.scss";
 import Wigdet from "./Wigdet";
-const { Map, MapView } = require("api/api").default;
+import ArcGISMap from "api/Map";
+import MapView from "api/views/MapView";
 
 function App() {
   const mapDiv = useRef(null);
@@ -10,7 +11,7 @@ function App() {
 
   useEffect(() => {
     if (mapDiv.current) {
-      const map = new Map({
+      const map = new ArcGISMap({
         basemap: "topo-vector",
       });
 

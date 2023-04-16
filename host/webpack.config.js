@@ -45,6 +45,7 @@ module.exports = (_, argv) => ({
       filename: "remoteEntry.js",
       remotes: {
         api: "api@http://localhost:8000/remoteEntry.js",
+        panel: "panel@http://localhost:3010/remoteEntry.js",
         sketch: "sketch@http://localhost:3000/remoteEntry.js",
       },
       exposes: {},

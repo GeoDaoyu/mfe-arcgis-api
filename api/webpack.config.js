@@ -45,7 +45,10 @@ module.exports = (_, argv) => ({
       filename: "remoteEntry.js",
       remotes: {},
       exposes: {
-        "./api": "./src/index.js"
+        "./Map": "./src/Map.js",
+        "./views/MapView": "./src/MapView.js",
+        "./layers/GraphicsLayer": "./src/GraphicsLayer.js",
+        "./widgets/Sketch": "./src/Sketch.js",
       },
       shared: {
         ...deps,

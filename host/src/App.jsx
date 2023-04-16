@@ -1,8 +1,10 @@
 import React, { useRef, useState, useEffect } from "react";
 import ReactDOM from "react-dom/client";
 import "./index.scss";
+import ArcGISMap from "api/Map";
+import MapView from "api/views/MapView";
 import Wigdet from "sketch/Sketch";
-const { Map, MapView } = require("api/api").default;
+import Panel from "panel/Panel";
 
 function App() {
   const mapDiv = useRef(null);
@@ -10,7 +12,7 @@ function App() {
 
   useEffect(() => {
     if (mapDiv.current) {
-      const map = new Map({
+      const map = new ArcGISMap({
         basemap: "satellite",
       });
 
@@ -27,9 +29,9 @@ function App() {
 
   return (
     <div className="h-full w-full p-0 m-0" ref={mapDiv}>
-      <div className="absolute top-4 right-4">
+      <Panel className="absolute top-4 right-4" title="Wigdet from Remote">
         <Wigdet view={view} />
-      </div>
+      </Panel>
     </div>
   );
 }
