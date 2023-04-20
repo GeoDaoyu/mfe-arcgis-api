@@ -1,0 +1,14 @@
+{
+  "name": "mfe-arcgis-api",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "host": "npm start --prefix host",
+    "sketch": "npm start --prefix ./remote/sketch",
+    "panel": "npm start --prefix ./remote/panel",
+    "start": "npm run host & npm run sketch & npm run panel"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
