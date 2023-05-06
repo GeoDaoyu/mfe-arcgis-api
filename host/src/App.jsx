@@ -29,9 +29,9 @@ function App() {
 
   return (
     <div className="h-full w-full p-0 m-0" ref={mapDiv}>
-      {/* <Panel className="absolute top-4 right-4" title="Wigdet from Remote">
+      <Panel className="absolute top-4 right-4" title="面板">
         <Wigdet view={view} />
-      </Panel> */}
+      </Panel>
     </div>
   );
 }
