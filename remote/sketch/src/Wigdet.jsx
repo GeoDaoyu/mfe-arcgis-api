@@ -13,6 +13,18 @@ export default ({ view }) => {
         layer: graphicsLayer,
         view: view,
         creationMode: "update",
+        // visibleElements: {
+        //   createTools: {
+        //     point: false,
+        //     circle: false,
+        //   },
+        //   selectionTools: {
+        //     "lasso-selection": false,
+        //     "rectangle-selection": false,
+        //   },
+        //   settingsMenu: false,
+        //   undoRedoMenu: false,
+        // },
       });
     }
   }, [view]);

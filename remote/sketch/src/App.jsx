@@ -28,7 +28,7 @@ function App() {
   return (
     <div className="h-full w-full p-0 m-0" ref={mapDiv}>
       <div className="absolute top-4 right-4">
-        <Wigdet view={view} lya />
+        <Wigdet view={view} />
       </div>
     </div>
   );
